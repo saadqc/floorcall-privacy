@@ -11,17 +11,17 @@
   <link rel="apple-touch-icon" href="floorcall.png">
   <style>
     * { box-sizing: border-box }
-    body { margin: 0; color: #243e44; background: #fffaef; font: 1.055rem/1.65 system-ui, sans-serif; }
+    body { margin: 0; color: #243e44; background: #fffaef; font: 1.025rem/1.54 system-ui, sans-serif; }
     main { max-width: 44rem; margin: auto; padding: clamp(1.2rem, 5vw, 3.5rem) 1.35rem 4rem; }
     header { border-bottom: 1px solid #dbcdb5; padding-bottom: 1.2rem }
     .brand { display: flex; align-items: center; gap: .65rem; font-size: 1.35rem; font-weight: 800; }
     .brand img { border-radius: 22% }
     h1, h2 { letter-spacing: -.025em; line-height: 1.17; text-wrap: balance }
     h1 { font-size: clamp(2.1rem, 7vw, 3.3rem); margin: 1.2rem 0 .6rem }
-    h2 { font-size: 1.36rem; margin: 1.9rem 0 .5rem; color: #235c58 }
+    h2 { font-size: 1.36rem; margin: 1.3rem 0 .35rem; color: #235c58 }
     p { margin: .5rem 0 .9rem }
     .meta, footer { font-size: .93rem; color: #526166; margin: 0 }
-    .lead { font-size: 1.15rem; margin: 1.45rem 0; font-weight: 540 }
+    .lead { font-size: 1.09rem; margin: 1.2rem 0; font-weight: 540 }
     a { color: #983d25; text-underline-offset: .18em; overflow-wrap: anywhere }
     a:focus-visible { outline: 3px solid #1a7366; outline-offset: .2rem }
     footer { border-top: 1px solid #dbcdb5; margin-top: 2rem; padding-top: 1rem }
@@ -40,55 +40,26 @@
       Floorcall
     </div>
     <h1>Privacy Policy</h1>
-    <p class="meta">Zehna Tech · Android<br>Effective <time datetime="2026-12-16">16 December 2026</time></p>
+    <p class="meta">Zehna Tech · Updated <time datetime="2026-12-16">16 December 2026</time></p>
   </header>
-  <p class="lead">Play offline without signing in. We save scores when you connect. You choose whether other players can see them.</p>
-  <p>Floorcall is an Android game by Zehna Tech for ages 13 and up. We don’t sell your personal information.</p>
+  <p class="lead">You can play offline without signing in. Your scores are private unless you join the leaderboard. We don’t sell your data.</p>
 
-  <h2>What does Floorcall save?</h2>
-  <p>Your progress, postcards and settings stay on your phone. You get a random nickname and player ID. We don’t ask for your name or email to play.</p>
-  <p>We receive your moves, results and play times, including offline games, when you connect. These help us keep scores fair and spot tricky puzzles.</p>
+  <h2>What we save</h2>
+  <p>Your phone keeps your progress, postcards and settings. When you connect, we save your player ID, nickname, moves, results and play times to check scores and see where players get stuck.</p>
+  <p>Share or hide your nickname, rank and scores in <strong>My stats → Leaderboard</strong>. Hiding them keeps your results private.</p>
+
+  <h2>Ads and purchases</h2>
+  <p>Google provides ads and handles purchases. We check receipts to restore Premium. We never see your card details.</p>
   <details>
-    <summary>How we protect and use scores</summary>
-    <p>Your phone also remembers which voice lines you’ve heard. We encrypt results as they travel to us. Cloudflare hosts our records and uses your IP address to handle requests and prevent misuse. We keep your nickname, player ID, a private code that identifies your profile, your leaderboard choice and each attempt’s ID, puzzle, difficulty, moves and times.</p>
-    <p>We count trips and how often you use the reserve lift, check results and look at overall patterns such as repeat visits. Monthly rankings count a game in the month we receive it. Early scores may be reset before launch.</p>
+    <summary>Who handles your data?</summary>
+    <p>Cloudflare stores our game records and uses your IP address to prevent abuse. We encrypt results in transit and keep a protected code to link purchases to your profile.</p>
+    <p>Google may collect and share your IP address, approximate location, device and account IDs, app activity and crash reports to show and measure ads and prevent fraud. See <a href="https://policies.google.com/technologies/partner-sites">Google’s explanation</a>. Where available, change your choices under <strong>Settings → Ad privacy options</strong>.</p>
+    <p>If you contact us, we use your email and message to help you. We keep them only as long as needed for support and legal obligations.</p>
   </details>
 
-  <h2>Who can see my score?</h2>
-  <p>Scores start out private. In <strong>My stats → Leaderboard</strong>, choose <strong>Join</strong> to share your nickname, rank, scores and puzzles completed. Choose <strong>Hide</strong> to leave the rankings. We still save your results privately.</p>
-
-  <h2>What about ads?</h2>
-  <p>The first 15 puzzles are ad-free. After that, you may see ads between puzzles. Even sample ads can send information to Google. Where available, you can change your choices in <strong>Settings → Ad privacy options</strong>.</p>
-  <details>
-    <summary>What Google and Floorcall use for ads</summary>
-    <p>Google AdMob may collect and share your IP address, approximate location, device and account IDs, taps, video views, app launches and reports about crashes or performance. Google uses this information to show and measure ads and prevent fraud. It encrypts the data in transit and saves your privacy choices.</p>
-    <p>You can manage your advertising ID in Android settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses app data</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
-    <p>Floorcall remembers how many puzzles you’ve cleared and when you last saw an ad to space ads out. We use your player ID to check for ad-free offers.</p>
-  </details>
-
-  <h2>What if I buy Premium?</h2>
-  <p>Google Play handles the payment. We never see your card details. Floorcall remembers your purchase on your phone so you can play without ads offline.</p>
-  <details>
-    <summary>How purchases and progress are restored</summary>
-    <p>We send Google Play a code for your game profile. To link or restore it, we check the purchase receipt, including the item, purchase status and order details. We keep a protected code linking the purchase to your profile and discard the receipt. Google keeps its own purchase records.</p>
-    <p>Reinstalling starts a new profile. Google Play may recognise Premium automatically. Confirming <strong>Settings → Restore purchase</strong> can replace local progress with the puzzles saved on your linked profile. Your newer profile then stays separate and inactive. Some older purchases restore Premium only.</p>
-  </details>
-
-  <h2 id="delete-data">How do I delete my data?</h2>
-  <p>Email <a href="mailto:floorcall@zehna.xyz?subject=Delete%20my%20Floorcall%20data">floorcall@zehna.xyz</a> with your nickname from <strong>My stats → Leaderboard</strong> and ask us to delete your records. It’s easier before you uninstall. We may need to verify your request. Never send passwords, receipts or payment details.</p>
-  <p><strong>Reset progress</strong> restarts your puzzles. Uninstalling clears your local saves and any unsent results. Neither action deletes online records or cancels purchases.</p>
-  <details>
-    <summary>How long we keep records</summary>
-    <p>We keep player records, including inactive profiles, until we delete them at your request or clear early play records. Deletion removes your profile, access codes, purchase link, results and rankings from our active records. Playing online again may create a new profile. Pictures you saved separately stay in your gallery until you delete them.</p>
-  </details>
-
-  <h2>Questions or feedback?</h2>
-  <p>Email <a href="mailto:floorcall@zehna.xyz">floorcall@zehna.xyz</a>. Parents and guardians can also ask us to remove a child’s data.</p>
-  <details>
-    <summary>What we keep when you contact us</summary>
-    <p>You can edit a report before sending it. Our support team uses your name, email, message and attachments to look into your request. Our email providers deliver and store messages. We keep them as long as needed to help you and meet legal obligations. To request a copy or deletion, write from the same address.</p>
-  </details>
-  <p>If we change how we use your data, we’ll update this page and the date above.</p>
+  <h2 id="delete-data">Delete your data</h2>
+  <p>Email <a href="mailto:floorcall@zehna.xyz?subject=Delete%20my%20Floorcall%20data">floorcall@zehna.xyz</a> with your game nickname. We keep online records until you request deletion or we clear early scores. Uninstalling only removes your phone’s copy.</p>
+  <p>Floorcall is for ages 13 and up. Parents can contact us about a child’s data.</p>
   <footer>Floorcall · Zehna Tech · <a href="terms/">Terms of Service</a></footer>
 </main>
 </body>
